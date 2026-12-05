@@ -1,0 +1,29 @@
+:root {
+  font-family: Tahoma, Arial, sans-serif;
+  color: #102533;
+  background: #e8f1ef;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 280px; min-height: 100vh; background: radial-gradient(ellipse at 70% 8%, #d2e8de 0, transparent 56%), #e8f1ef; }
+.shell { width: min(100% - 32px, 640px); margin-inline: auto; padding-block: 36px 64px; }
+.top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-block-end: 20px; }
+.brand { display: flex; align-items: center; gap: 8px; margin: 0; color: #0c403c; font-weight: 700; }
+.brand span { width: 10px; height: 10px; background: #087c68; border-radius: 50%; }
+.locales { display: flex; gap: 2px; border: 1px solid #809a95; border-radius: 12px; padding: 3px; background: #f9fcfb; }
+.locales button { padding: 7px 10px; border-radius: 8px; border: none; background: transparent; color: #163d39; font: inherit; cursor: pointer; }
+.locales button[aria-pressed="true"] { background: #075e55; color: white; }
+.locales button:focus-visible, .review.Mui-focusVisible { outline: 3px solid #075e55; outline-offset: 3px; }
+.paper { border: 1px solid #c0d0ce; border-radius: 22px; background: #fff; padding: clamp(20px, 5vw, 44px); box-shadow: 0 16px 46px #0f352813; }
+.eyebrow { margin: 0 0 8px; font-size: .79rem; letter-spacing: .04em; font-weight: 700; color: #075e55; }
+h1 { margin: 0; font-size: clamp(1.7rem, 5.2vw, 2.45rem); line-height: 1.4; }
+.intro { margin: 7px 0 12px; color: #425963; line-height: 1.7; }
+.badge { display: inline-block; margin: 0 0 30px; border-radius: 14px; padding: 4px 10px; color: #075e55; background: #e1f4ec; font-size: .82rem; }
+.application { display: grid; gap: 20px; }
+.review { justify-self: start; }
+.summary { display: grid; gap: 10px; margin-block: 18px 0; border-top: 1px solid #d5e0dc; padding-top: 16px; }
+.summary div { display: flex; align-items: baseline; gap: .55rem; flex-wrap: wrap; }
+.summary dd { margin: 0; font-weight: 700; overflow-wrap: anywhere; min-width: 0; }
+.code { white-space: nowrap; border-radius: 5px; background: #e9f4f0; padding: 2px 6px; font-family: ui-monospace, monospace; }
+@media (max-width: 380px) { .shell { padding-block-start: 20px; } }
